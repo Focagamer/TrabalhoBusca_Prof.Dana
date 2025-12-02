@@ -1,0 +1,29 @@
+insert into usuarios
+
+(id, nome, idade, email, telefone, curso, periodo)
+
+values 
+
+(1, 'Lucas', 25, 'LucasRei@gmail.com', '(62)91597-7536', 'Direito', '2 período'),
+(2, 'Mariana', 22, 'mariana.lopes@gmail.com', '(62)91234-5678', 'Engenharia Civil', '3 período'),
+(3, 'Rafael', 28, 'rafael.santos@gmail.com', '(62)99888-1122', 'Sistemas de Informação', '5 período'),
+(4, 'Beatriz', 21, 'bia.souza@gmail.com', '(62)98765-4433', 'Administração', '1 período'),
+(5, 'Thiago', 24, 'thiago.mendes@gmail.com', '(62)99111-2233', 'Ciências Contábeis', '4 período'),
+(6, 'Juliana', 23, 'juliana.moraes@gmail.com', '(62)98444-5566', 'Psicologia', '2 período'),
+(7, 'Gustavo', 27, 'gustavo.almeida@gmail.com', '(62)99333-7788', 'Engenharia Mecânica', '6 período'),
+(8, 'Camila', 20, 'camila.ferraz@gmail.com', '(62)98123-4455', 'Pedagogia', '1 período'),
+(9, 'Bruno', 26, 'bruno.pires@gmail.com', '(62)98877-9900', 'Educação Física', '4 período'),
+(10, 'Fernanda', 22, 'fernanda.flores@gmail.com', '(62)98221-3344', 'Biomedicina', '3 período'),
+(11, 'André', 25, 'andre.lima@gmail.com', '(62)99771-2255', 'Direito', '7 período'),
+(12, 'Carolina', 19, 'carol.santana@gmail.com', '(62)98989-1212', 'Arquitetura', '1 período'),
+(13, 'Mateus', 23, 'mateus.silva@gmail.com', '(62)98485-4545', 'Ciência da Computação', '2 período'),
+(14, 'Larissa', 24, 'larissa.costa@gmail.com', '(62)99009-0909', 'Enfermagem', '4 período'),
+(15, 'Diego', 29, 'diego.freitas@gmail.com', '(62)98686-3131', 'Medicina Veterinária', '7 período'),
+(16, 'Patrícia', 26, 'patricia.goncalves@gmail.com', '(62)98555-4747', 'Nutrição', '5 período'),
+(17, 'Vitor', 22, 'vitor.camargo@gmail.com', '(62)99112-9898', 'Engenharia Elétrica', '3 período'),
+(18, 'Ana Clara', 23, 'anaclara.rocha@gmail.com', '(62)98333-6622', 'Publicidade e Propaganda', '4 período'),
+(19, 'Henrique', 27, 'henrique.martins@gmail.com', '(62)99944-2288', 'Gastronomia', '6 período'),
+(20, 'Sofia', 21, 'sofia.ramos@gmail.com', '(62)98117-8811', 'Moda', '2 período'),
+(21, 'Pedro', 24, 'pedro.queiroz@gmail.com', '(62)99595-3366', 'Análise e Desenvolvimento de Sistemas', '3 período');
+
+
